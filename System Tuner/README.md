@@ -65,17 +65,32 @@ Compatibility may vary depending on firmware versions, kernel configuration, dev
 
 ## Installation
 
-1. Download the latest available version of `System Tuner.sh` from this repository.
-2. Transfer the script to the device.
-3. Place it in the appropriate system applications directory.
-4. Ensure that the file has executable permissions.
-5. Launch the application from the device.
+System Tuner supports installation through the EmulationStation Ports directory.
 
-Example installation command:
+### Installation Steps
+
+1. Download the latest `System Tuner.sh` file from this repository.
+2. Transfer the script to your device.
+3. Place the file in the following directory:
+
+```text
+/roms/ports/
+```
+
+4. Ensure the script has executable permissions:
 
 ```bash
-sudo chmod +x "/opt/system/System Tuner.sh"
+chmod +x "/roms/ports/System Tuner.sh"
 ```
+
+**Note:** Adding executable permissions is generally not necessary when the firmware launches scripts through an interpreter. However, applying this permission is recommended to ensure direct execution compatibility.
+
+5. Restart EmulationStation or refresh the Ports game list if necessary.
+6. Launch **System Tuner** from the Ports section.
+
+### Alternative Installation
+
+The application can also be placed in `/opt/system/` for direct system-level access, provided an appropriate launch method is configured.
 
 ---
 
@@ -118,4 +133,3 @@ Version history and development updates are documented in the project repository
 System Tuner is an independent community-developed project. It is not affiliated with, endorsed by or officially supported by Rockchip or the manufacturers of the R36H Pro Max.
 
 All trademarks and product names belong to their respective owners.
-
