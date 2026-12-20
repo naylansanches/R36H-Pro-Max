@@ -1,51 +1,121 @@
 # System Tuner
 
-Advanced hardware tuning utility for the R36H Pro Max handheld console.
+**Advanced Hardware Configuration Utility for the R36H Pro Max**
 
-## Overview
+System Tuner is a hardware configuration and performance management utility developed specifically for the R36H Pro Max handheld console, based on the Rockchip RK3326 platform.
 
-System Tuner is an advanced system utility designed to provide direct control over hardware performance parameters on RK3326-based handheld devices.
+The project provides an integrated interface for managing hardware operating parameters, including CPU, GPU and RAM configuration. Its primary objective is to give users greater control over hardware behavior through an accessible interface while incorporating compatibility checks and safety mechanisms.
 
-The project focuses on CPU, GPU and RAM frequency and voltage management, with hardware compatibility validation and safeguards designed to minimize configuration risks.
+---
 
-## Hardware Target
+## Interface Preview
 
-- SoC: Rockchip RK3326
-- GPU: ARM Mali-G31 MP2
-- Memory: 1GB DDR3
-- Power Management: RK817 PMIC
-- Operating Systems: ArkOS4Clone / dArkOS4Clone
+The following screenshots demonstrate the application's interface and its hardware configuration workflow.
 
-## Features
+### Main Interface
 
-- CPU frequency and voltage management.
-- GPU frequency and voltage management.
-- RAM frequency and voltage management.
-- CPU governor configuration.
-- Hardware compatibility verification.
-- DTB and kernel validation.
-- Automatic backups and recovery safeguards.
-- Built-in hardware stress testing.
-- Optimized graphical interface.
+The main screen provides access to the application's configuration and hardware management features.
 
-## Safety
+![System Tuner Main Interface](assets/screenshots/main-interface.png)
 
-System Tuner incorporates multiple validation mechanisms, including hardware identification, voltage range validation, compatibility checks and protected DTB modification procedures.
+### Component Selection
 
-The utility does not modify the kernel, bootloader or ATF.
+The component selection screen provides access to the available hardware configuration sections.
 
-**Advanced users only.** Incorrect voltage or frequency configurations may cause instability, data corruption or permanent hardware damage.
+![Component Selection](assets/screenshots/component-selection.png)
 
-## Development
+### RAM Tuning
 
-**Current development version:** V20
+The RAM configuration interface demonstrates the parameter management layout, including the presentation of hardware operating values.
 
-Physical hardware validation is still required for final compatibility certification.
+![RAM Tuning](assets/screenshots/ram-tuning.png)
 
-## Distribution
+---
 
-This repository contains project documentation and development information. Source code is not included.
+## Key Features
+
+- **CPU Configuration:** Management of processor operating parameters, including frequency and voltage settings.
+- **GPU Configuration:** Dedicated configuration interface for graphics processing parameters.
+- **RAM Configuration:** Memory operating parameter management.
+- **Hardware Detection:** Identification and validation of supported hardware configurations.
+- **Compatibility Checks:** Verification of relevant system information before applying configuration changes.
+- **Safety Mechanisms:** Validation procedures and safeguards designed to reduce the risk of invalid configurations.
+- **Graphical Interface:** Integrated interface designed for the R36H Pro Max display and navigation controls.
+
+---
+
+## Hardware Platform
+
+| Component | Specification |
+|---|---|
+| Device | R36H Pro Max |
+| SoC | Rockchip RK3326 |
+| GPU | ARM Mali-G31 MP2 |
+| Memory | 1 GB DDR3 |
+| PMIC | Rockchip RK817 |
+| Display | 1024 × 768 |
+
+## Software Compatibility
+
+System Tuner is developed for the R36H Pro Max software environment, with a focus on ArkOS-based firmware configurations.
+
+Compatibility may vary depending on firmware versions, kernel configuration, device tree configuration and hardware revisions.
+
+---
+
+## Installation
+
+1. Download the latest available version of `System Tuner.sh` from this repository.
+2. Transfer the script to the device.
+3. Place it in the appropriate system applications directory.
+4. Ensure that the file has executable permissions.
+5. Launch the application from the device.
+
+Example installation command:
+
+```bash
+sudo chmod +x "/opt/system/System Tuner.sh"
+```
+
+---
+
+## Safety and Technical Considerations
+
+System Tuner provides access to low-level hardware operating parameters. Changes to frequency and voltage configurations can affect system stability, power consumption and component temperatures.
+
+Users should:
+
+- Understand the implications of frequency and voltage adjustments.
+- Avoid applying unsupported hardware configurations.
+- Preserve original configuration files before making modifications.
+- Test configuration changes carefully.
+- Maintain a recoverable system backup.
+
+Incorrect configurations may result in system instability, boot failures or hardware damage.
+
+**Use this software at your own risk.**
+
+---
+
+## Open Source
+
+System Tuner is an open-source project. Its source code is publicly available to encourage transparency, technical review, collaboration and further development within the handheld gaming community.
+
+Contributions, bug reports and technical feedback are welcome.
+
+---
+
+## Project Development
+
+System Tuner is continuously developed and improved, with a focus on reliability, hardware compatibility, interface consistency and performance.
+
+Version history and development updates are documented in the project repository.
+
+---
 
 ## Disclaimer
 
-Use at your own risk. The developer assumes no responsibility for hardware damage, data loss or system instability resulting from improper configuration or use.
+System Tuner is an independent community-developed project. It is not affiliated with, endorsed by or officially supported by Rockchip or the manufacturers of the R36H Pro Max.
+
+All trademarks and product names belong to their respective owners.
+
